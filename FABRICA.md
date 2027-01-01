@@ -23,6 +23,7 @@ Cada ejecución publica **como máximo 2 páginas nuevas** (o actualiza páginas
 - **Deportes**: las fechas y los rivales son hechos y se pueden publicar. No uses logos ni te presentes como sitio oficial. Indica las horas en hora de Chile continental.
 - **Educación**: usa datos de mifuturo.cl, CNA (acreditación), DEMRE (PAES) y beneficiosestudiantiles.cl (becas y gratuidad). No hagas rankings inventados: di qué criterio se usa.
 - ES5 en el JavaScript (el público usa celulares y Safari antiguos): sin `?.`, `??`, `let/const` ni funciones flecha.
+- Nunca borres ni cambies google8951fd7ede5c2797.html (verificación de Google Search Console).
 - No cambies el diseño general (`css/estilo.css`, cabecera, pie) salvo para corregir errores.
 
 ## Cola
